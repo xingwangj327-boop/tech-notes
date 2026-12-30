@@ -4,7 +4,7 @@
 
 ## 网络与代理
 
-- [Clash Party 开启 TUN 后，微信发图偶尔失败怎么办？](networking/clash-party-wechat-ipv6.md)
+- [开启 Clash Party 后，微信发送消息很慢：一次 IPv6 直连超时排查](networking/clash-party-wechat-ipv6.md)
 
   Windows · Clash Party 2.0.6 · 微信已命中直连规则，仍频繁出现 IPv6 超时。
 
